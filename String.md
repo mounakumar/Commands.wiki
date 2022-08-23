@@ -14,12 +14,14 @@ A string type is a variable-length ordered collection of characters. The length 
 |:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
 Equality|str1==str2 | Returns 1 if the two strings are equal and 0 if they are not  |       
 Inequality|str1!=str2     |Returns 1 if the two strings are not equal and 0 if they are| 
-Comparison|Str1 < Str2, Str1 <= Str2, Str1 > Str2, Str1 >= Str2|Returns 1 if the corresponding condition is true and 0 if false|
+Comparison|Str1 < Str2, Str1 <= Str2, Str1 > Str2, Str1 >= Str2 |Returns 1 if the corresponding condition is true and 0 if false|
 Concatenation|{Str1, Str2, ..., StrN}  | All strings will be concatenated into one resultant string                                        
 Replication | {multiplier{Str}} | Replicates the string N number of times, where N is specified by the multiplier|
 Indexing | Str[index] | Returns a byte, the ASCII code at the given index. If given index is out of range, it returns 0|
 
 ---
+
+****String Methods**** 
 
 Function | Description
 -- | --
@@ -31,4 +33,9 @@ tolower() | Returns the lowercase of string.
 compare() | Returns the string compare result .
 icompare() | Returns caseless string compare result
 substr() | Returns the sub string of main string.
+
+
+
+
+
 
