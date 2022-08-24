@@ -1,0 +1,10 @@
+# enum
+
+Enumerated data types defines a set of named values.
+
+****Syntax**** : `enum enum_base_type(optional) { <enum_name_declaration> = constant_expr(optional)...} <enum_type_identifier>;`
+
+* An enumerated type is stored as type ‘int’ unless specified as something else.
+* This type automatically gives a unique value to every name in the list.
+* Values default to the ‘int’ type starting at 0 and then incrementing by 1.
+* If a value is not specified for a name, it gets the value of the previous name in the list incremented by 1.
