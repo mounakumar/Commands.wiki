@@ -11,15 +11,13 @@ Enumerated data types defines a set of named values.
 
 ---
 
-Method | Description
--- | --
-first() | returns the value of the first member of the enumeration
-last() | returns the value of the last member of the enumeration
-next() | returns the value of next member of the enumeration
-next(N) | returns the value of next Nth member of the enumeration
-prev() | returns the value of previous member of the enumeration
-prev(N) | returns the value of previous Nth member of the enumeration
-num() | returns the number of elements in the given enumeration
-name() | returns the string representation of the given enumeration value
+sl.no|Method | Description
+-- |-- | --
+1|first() | returns the value of the first member of the enumeration
+2|last() | returns the value of the last member of the enumeration
+3|next() | returns the value of next member of the enumeration
+4|prev() | returns the value of previous member of the enumeration
+5|num() | returns the number of elements in the given enumeration
+6|name() | returns the string representation of the given enumeration value
 
 
