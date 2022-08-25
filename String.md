@@ -67,10 +67,10 @@ Function | Description
 str.len() | Returns length of string.
 str.putc() | Used to assign one character of string.
 str.getc() | Returns a character.
-str.toupper() | Returns the uppercase of string.
 str.tolower() | Returns the lowercase of string.
-str.compare(s) | Returns the string compare result .
-str.icompare(s) | Returns caseless string compare result
+str.toupper() | Returns the uppercase of string.
+str.compare(s) | Returns the string compare result as ascii value.
+str.icompare(s) | Returns caseless string compare result as ascii value.
 str.substr(i,j) | Returns the sub string of main string.
 
                  Tabular column.2. string methods
@@ -79,17 +79,28 @@ str.substr(i,j) | Returns the sub string of main string.
 
 Consider a string Manipal,
 
+* str.len(), here it will give the length of a string. As we considered Manipal, here there are 7 ascii character. So the output is 7.
+
+* str.putc(), it is used to assign one character of a string. So consider one temp variable to store the changes of the string and assign character "t" for 3rd index as given temp.putc(3, "t"). And the output we'll get as Mantpal.
+
+* str.getc(), it returns a character as output. Here mention the index of a character, which we want to get as output as given str.getc(1). And the output we get as a.
+
+* str.tolower(), it gives a string in lowercase. So the output will be manipal.
+
+* str.toupper(), it gives a string in uppercase. So the output will be MANIPAL.
+
+* str.compare(s), it will compare the string and gives output in ascii value. To make comparison, declare one more string as mirafra, and compare Manipal with mirafra. Here comparison will takes place with each character of a string Manipal with the each character of mirafra sequentially. Here ascii value of M = 77 and m = 109. So the difference between 77-109 is -32. So we get the output as -32.
+
+* str.icompare(s), it will compare the string without considering the cases of letters, and gives output in ascii value. As mentioned above, the strings are Manipal and mirafra, here it's a case insensitive comparison, M and m will consider as same, and next letters are a = 97 and i = 105, hence the difference between them is (97 - 105) -8. So the output is -8.
+
+* str.substr(i,j), it gives the sub string of main string. So we should mention the sub string indices which are to be displayed as given, str.substr(1,2). In Manipal the 1 and 2 index ascii characters are a and n. So the output will be an.
 
 
-
-
-
-
-
+The below figure.2. shows the output of string methods.
 
 ![string_me1](https://user-images.githubusercontent.com/110443214/186593154-352ce852-f258-4058-bd7f-9942e0374ea7.png)
 
-
+                                          Figure.2. Output of string methods
 
 
 
