@@ -73,6 +73,19 @@ str.compare(s) | Returns the string compare result .
 str.icompare(s) | Returns caseless string compare result
 str.substr(i,j) | Returns the sub string of main string.
 
+                 Tabular column.2. string methods
+
+****Example:****
+
+Consider a string Manipal,
+
+
+
+
+
+
+
+
 
 ![string_me1](https://user-images.githubusercontent.com/110443214/186593154-352ce852-f258-4058-bd7f-9942e0374ea7.png)
 
