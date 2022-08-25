@@ -52,7 +52,7 @@ l
 The below figure.1 illustrates the output for string operators
 
 
-![string_op1](https://user-images.githubusercontent.com/110443214/186592316-3eee66de-582c-472b-97d9-967a0ed232dc.png)
+![string_operators](https://user-images.githubusercontent.com/110443214/186611184-bf118615-9572-4b40-9ec5-98cdc7df252d.png)
 
                                    Figure.1. Output of string operators
 
