@@ -23,9 +23,38 @@ Concatenation|{Str1, Str2, ..., StrN}  | All strings will be concatenated into o
 Replication | {multiplier{Str}} | Replicates the string N number of times, where N is specified by the multiplier|
 Indexing | Str[index] | Returns a byte, the ASCII code at the given index. If given index is out of range, it returns 0|
 
+                                          Tabular column.1.string operators
+
+****Example:****
+
+Consider 2 strings, str1 as Manipal and str2 as Udupi,
+  
+* Equality operator (str1 == str2), here the string 1 each letter ASCII value will be compared with string 2's of each letter sequentially, if it is equal then it will return 1 or else 0, here instead of 1 and 0 we're using statements. In this example, strings are not equal, because the ascii value of U is 85 and M is 77. Here the first letters ascii value are not same so it will display as strings are not equal.
+
+* Inequality operator (str1 != str2) , here the string 1 each letter ASCII value will be compared with string 2's of each letter sequentially, if it is not equal then it will return 1 or else 0, here instead of 1 and 0 we're using statements. In this example, strings are not equal, because the ascii value of U is 85 and M is 77. Here the first letters ascii value are not same so it will display as strings are not equal.
+
+* Comparison operator (>, => ,<, =<), here the string 1 each letter ASCII value will be compared with string 2's of each letter sequentially, here it will check for >, => ,<, =< condition, if any of these becomes true, it will return 1. Here as we discussed in the above points, U as large ascii value, so here string1 < string2 and string1 =< string2.
+
+* Concatenation operator ({str1,str2}), here 2 strings are concatenated and resultant is single string. So output will be ManipalUdupi.
+
+* Replication operator ({2{str1}}), here it replicates the string N number of times, where N is specified by the multiplier. Here we're considering N as 2, so string1 will be replicated 2 times, and the output is ManipalManipal.
+
+* Displaying index letter (str1[i]), here we'll get the ascii character at mentioned index number. In this case, we've included for loop to display all the ascii characters of a string, so we get the output as   
+M  
+a  
+n  
+i  
+p  
+a  
+l  
+
+
+The below figure.1 illustrates the output for string operators
+
 
 ![string_op1](https://user-images.githubusercontent.com/110443214/186592316-3eee66de-582c-472b-97d9-967a0ed232dc.png)
 
+                                   Figure.1. Output of string operators
 
 
 ---
