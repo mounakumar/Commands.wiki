@@ -24,7 +24,7 @@ Replication | {multiplier{Str}} | Replicates the string N number of times, where
 Indexing | Str[index] | Returns a byte, the ASCII code at the given index. If given index is out of range, it returns 0|
 
 
-![string_op](https://user-images.githubusercontent.com/110443214/186589439-75264aa9-6eed-42c2-8f6e-d3c11c6146f8.png)
+![string_op1](https://user-images.githubusercontent.com/110443214/186592316-3eee66de-582c-472b-97d9-967a0ed232dc.png)
 
 
 
