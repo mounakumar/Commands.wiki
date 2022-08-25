@@ -23,6 +23,9 @@ Concatenation|{Str1, Str2, ..., StrN}  | All strings will be concatenated into o
 Replication | {multiplier{Str}} | Replicates the string N number of times, where N is specified by the multiplier|
 Indexing | Str[index] | Returns a byte, the ASCII code at the given index. If given index is out of range, it returns 0|
 
+
+![string_op](https://user-images.githubusercontent.com/110443214/186582781-2bd7125f-3cf6-48a4-bdd5-b3a326ac15d6.png)
+
 ---
 
 ****String Methods**** 
