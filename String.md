@@ -64,14 +64,14 @@ The below figure.1 illustrates the output for string operators
 
 Function | Description
 -- | --
-len() | Returns length of string.
-putc() | Used to assign one character of string.
-getc() | Returns a character.
-toupper() | Returns the uppercase of string.
-tolower() | Returns the lowercase of string.
-compare() | Returns the string compare result .
-icompare() | Returns caseless string compare result
-substr() | Returns the sub string of main string.
+str.len() | Returns length of string.
+str.putc() | Used to assign one character of string.
+str.getc() | Returns a character.
+str.toupper() | Returns the uppercase of string.
+str.tolower() | Returns the lowercase of string.
+str.compare(s) | Returns the string compare result .
+str.icompare(s) | Returns caseless string compare result
+str.substr(i,j) | Returns the sub string of main string.
 
 
 ![string_me1](https://user-images.githubusercontent.com/110443214/186593154-352ce852-f258-4058-bd7f-9942e0374ea7.png)
