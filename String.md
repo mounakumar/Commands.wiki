@@ -45,7 +45,8 @@ icompare() | Returns caseless string compare result
 substr() | Returns the sub string of main string.
 
 
-![string_me](https://user-images.githubusercontent.com/110443214/186588761-b17c39da-4055-486b-a5c1-c67dd6e18f4d.png)
+![string_me1](https://user-images.githubusercontent.com/110443214/186590622-c6ce9f84-076c-4d4e-be30-e89ed89457e1.png)
+
 
 
 
