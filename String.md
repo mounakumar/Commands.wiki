@@ -10,6 +10,8 @@ A string type is a variable-length ordered collection of characters. The length 
 * The indices of string variables shall be numbered from 0 to N–1 (where N is the length of the string) so that index 0 is the first (leftmost) character of the string and index N–1 is the last (rightmost) character of the string.
 * An un-initialized or empty string is represented with the special value “”. An empty string has 0 length. 
 
+---
+
 ****String operators**** 
 
  Operation   | **Operator**         | **Description**                                                                   | 
