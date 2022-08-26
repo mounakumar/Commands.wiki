@@ -12,7 +12,7 @@ A string type is a variable-length ordered collection of characters. The length 
 
 ---
 
-****String operators**** 
+****String operators cheat sheet**** 
 
  Operation   | **Operator**         | **Description**                                                                   | 
 |:---|:------------------------------------------ | :-------------------------------------------------------------------------------------|
@@ -60,7 +60,7 @@ The below figure.1 illustrates the output for string operators
 ---
 
 
-****String Methods**** 
+****String Methods cheat sheet**** 
 
 Function | Description
 -- | --
