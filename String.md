@@ -51,8 +51,8 @@ l
 
 The below figure.1 illustrates the output for string operators
 
+![string_oper2](https://user-images.githubusercontent.com/110443214/186822122-a5f85160-9938-41d3-811f-5b155df68cb2.png)
 
-![string_operators](https://user-images.githubusercontent.com/110443214/186611184-bf118615-9572-4b40-9ec5-98cdc7df252d.png)
 
                                    Figure.1. Output of string operators
 
@@ -98,7 +98,7 @@ Consider a string Manipal,
 
 The below figure.2. shows the output of string methods.
 
-![string_me1](https://user-images.githubusercontent.com/110443214/186593154-352ce852-f258-4058-bd7f-9942e0374ea7.png)
+![string_method2](https://user-images.githubusercontent.com/110443214/186822759-93e298e7-88c9-4c73-b300-54e0bf76a383.png)
 
                                           Figure.2. Output of string methods
 
