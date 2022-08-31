@@ -26,9 +26,9 @@ Above diagram shows connecting design and testbench with the interface.
 
 ****Example****:
 
-`interface and_if;`
-`logic a,b,y;`
-`endinterface`
+`interface and_if;`   
+`logic a,b,y;`       
+`endinterface`    
 
 
 ****Advantages of SystemVerilog interfaces****
