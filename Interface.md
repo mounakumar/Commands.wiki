@@ -1,0 +1,44 @@
+# Interface
+
+In Verilog, the communication between blocks is specified using module ports. SystemVerilog adds the interface construct which encapsulates the communication between blocks. An interface is a bundle of signals or nets through which a testbench communicates with a design.
+
+****Interface Construct****
+
+The interface construct is used to connect the design and testbench.
+
+systemverilog without Interface 
+
+Above diagram shows connecting design and testbench without interface.
+
+
+SystemVerilog Interface
+
+
+Above diagram shows connecting design and testbench with the interface.
+
+****Syntax****:
+
+
+`interface (interface_name) ([port_list]);`  
+ ` [list_os_signals] `    
+`endinterface`  
+
+
+****Example****:
+
+`interface and_if;`
+`logic a,b,y;`
+`endinterface`
+
+
+****Advantages of SystemVerilog interfaces****
+
+
+* In Verilog for the addition of new signals, it has to be manually changed everywhere that module has been instantiated. System Verilog made it easier to add new signals in the interface block for existing connections.
+* It has increased re-usability across the projects.
+* A set of signals can be easily shared across the components bypassing its handle.
+* It provides directional information (modports) and timing information (clocking blocks).
+* Interfaces can contain parameters, variables, functional coverage, assertions, tasks and functions.
+* Interfaces can contain procedural initial and always blocks and continuous assign statements.
+
+
