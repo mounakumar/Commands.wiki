@@ -42,3 +42,8 @@ Above diagram shows connecting design and testbench with the interface.
 * Interfaces can contain procedural initial and always blocks and continuous assign statements.
 
 
+## Parameterized interface  
+
+Parameters can be used in interfaces to make vector sizes and other declarations within the interface reconfigurable using Verilog’s parameter redefinition constructs.
+
+
