@@ -47,3 +47,18 @@ Above diagram shows connecting design and testbench with the interface.
 Parameters can be used in interfaces to make vector sizes and other declarations within the interface reconfigurable using Verilog’s parameter redefinition constructs.
 
 
+****Syntax****
+
+`interface (interface_name) #(parameter parameter_name = initialize);`  
+ ` [list_os_signals] `    
+`endinterface` 
+
+
+****Example****
+
+`interface bus #(parameter WIDTH = 32)(input clk);`  
+  `logic [WIDTH-1:0] addr;`  
+  `logic [WIDTH-1:0] data;`  
+  `logic en;` 
+`endinterface`  
+
