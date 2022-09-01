@@ -19,13 +19,16 @@ systemverilog without Interface
 
 ![int Diagram](https://user-images.githubusercontent.com/110443214/187849761-4804babe-bebe-4c8f-8c41-b08bf7dd3e0d.jpg)
 
+                        Figure.1.top module without interface
+ 
 Above diagram shows connecting design and testbench without interface. 
 
 
 SystemVerilog Interface
 
 ![interface Diagram](https://user-images.githubusercontent.com/110443214/187851196-6acc7850-4fb0-4960-9515-3a329d724e28.jpg)
-
+ 
+                        Figure.2.top module without interface
 
 Above diagram shows connecting design and testbench with the interface.
 
