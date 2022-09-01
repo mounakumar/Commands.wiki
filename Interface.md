@@ -1,6 +1,15 @@
 # Interface
 
-In Verilog, the communication between blocks is specified using module ports. SystemVerilog adds the interface construct which encapsulates the communication between blocks. An interface is a bundle of signals or nets through which a testbench communicates with a design.
+In Verilog, the communication between blocks is specified using module ports.
+
+****Disadvantage of verilog module connections****
+
+* Declaration must be duplicated in multiple modules.  
+* Risk of mismatched declaration.  
+* A change in design specifications can require modifications in multiple modules.
+
+
+ SystemVerilog adds the interface construct which encapsulates the communication between blocks. An interface is a bundle of signals or nets through which a testbench communicates with a design.   
 
 ****Interface Construct****
 
@@ -8,7 +17,7 @@ The interface construct is used to connect the design and testbench.
 
 systemverilog without Interface 
 
-Above diagram shows connecting design and testbench without interface.
+Above diagram shows connecting design and testbench without interface. 
 
 
 SystemVerilog Interface
