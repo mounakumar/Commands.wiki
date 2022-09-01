@@ -17,10 +17,14 @@ The interface construct is used to connect the design and testbench.
 
 systemverilog without Interface 
 
+![int Diagram](https://user-images.githubusercontent.com/110443214/187849761-4804babe-bebe-4c8f-8c41-b08bf7dd3e0d.jpg)
+
 Above diagram shows connecting design and testbench without interface. 
 
 
 SystemVerilog Interface
+
+![interface Diagram](https://user-images.githubusercontent.com/110443214/187851196-6acc7850-4fb0-4960-9515-3a329d724e28.jpg)
 
 
 Above diagram shows connecting design and testbench with the interface.
