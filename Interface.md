@@ -77,9 +77,8 @@ Parameters can be used in interfaces to make vector sizes and other declarations
 
 ****Example****
 
-`interface bus #(parameter WIDTH = 32)(input clk);`  
-  `logic [WIDTH-1:0] addr;`  
-  `logic [WIDTH-1:0] data;`  
-  `logic en;` 
-`endinterface`  
+`interface count_if #(parameter N=3) ;`
+`logic reset,clk;`
+`logic [N:0] counter;`
+`endinterface`
 
