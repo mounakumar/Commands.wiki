@@ -10,7 +10,18 @@ In Verilog, the communication between blocks is specified using module ports.
 
 # Interface
 
- SystemVerilog adds the ****interface**** construct which encapsulates the communication between blocks. An ****interface**** is a bundle of signals or nets through which a testbench communicates with a design.   
+ SystemVerilog adds the ****interface**** construct which encapsulates the communication between blocks. An ****interface**** is a bundle of signals or nets through which a testbench communicates with a design. 
+
+sl. no. | **data type**         |
+|:--|:---------------------- |
+|1.|[Interface]() |
+|2.|[Parameterized interface]() |
+|3.|[Modports]() | 
+|4.|[Clocking blocks]() |
+|5.|[Virtual interface]() |
+
+
+        Tabular column.1. Interface  
 
 ![interface1](https://user-images.githubusercontent.com/110443214/188564362-e80552d8-68ba-474a-a552-678f2a647c26.JPG)
 
