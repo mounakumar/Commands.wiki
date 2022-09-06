@@ -1,4 +1,4 @@
-# Interface
+
 
 In Verilog, the communication between blocks is specified using module ports.
 
@@ -8,6 +8,7 @@ In Verilog, the communication between blocks is specified using module ports.
 * Risk of mismatched declaration.  
 * A change in design specifications can require modifications in multiple modules.
 
+# Interface
 
  SystemVerilog adds the ****interface**** construct which encapsulates the communication between blocks. An ****interface**** is a bundle of signals or nets through which a testbench communicates with a design.   
 
