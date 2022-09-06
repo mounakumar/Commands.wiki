@@ -65,6 +65,8 @@ Below diagram shows connecting design and testbench with the interface.
 * Interfaces can contain parameters, variables, functional coverage, assertions, tasks and functions.
 * Interfaces can contain procedural initial and always blocks and continuous assign statements.
 
+---
+
 
 ## Parameterized interface  
 
