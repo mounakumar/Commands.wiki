@@ -73,7 +73,7 @@ Below diagram shows connecting design and testbench with the interface.
     module top();
     
     //interface module
-    a_if inf();
+    and_if inf();
     
     //design module instantiate
     andg a1(.input_a(inf.input_a), .input_b(inf.input_b), .output_y(inf.output_y));
