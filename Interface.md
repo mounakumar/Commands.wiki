@@ -51,6 +51,8 @@ Below diagram shows connecting design and testbench with the interface.
 `logic a,b,y;`       
 `endinterface`    
 
+![interface 1png](https://user-images.githubusercontent.com/110443214/188553269-4f18c2b3-0670-4e98-b4a2-a0f86ace3ba5.png)
+
 
 ****Advantages of SystemVerilog interfaces****
 
@@ -81,4 +83,8 @@ Parameters can be used in interfaces to make vector sizes and other declarations
 `logic reset,clk;`  
 `logic [N:0] counter;`  
 `endinterface`  
+
+
+![para_interf1](https://user-images.githubusercontent.com/110443214/188553684-3e4dd712-73ba-4bb8-90fd-c0e64b6b1a65.png)
+
 
