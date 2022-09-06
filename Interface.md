@@ -11,6 +11,8 @@ In Verilog, the communication between blocks is specified using module ports.
 
  SystemVerilog adds the ****interface**** construct which encapsulates the communication between blocks. An ****interface**** is a bundle of signals or nets through which a testbench communicates with a design.   
 
+![interface11](https://user-images.githubusercontent.com/110443214/188561281-47bccfcb-21e4-443c-a51f-c0f65a909bbc.jpg)
+
 ****Interface Construct****
 
 The interface construct is used to connect the design and testbench.
