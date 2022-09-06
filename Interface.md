@@ -60,10 +60,14 @@ Below diagram shows connecting design and testbench with the interface.
 
 
 ****Example****:
+**Interface declaration**
 
 `interface and_if;`   
 `logic input_a,input_b,output_y;`       
 `endinterface`    
+
+
+**Design code for AND gate**
 
 Below figure shows the output of **and** **gate** using interface.
 
