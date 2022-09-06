@@ -24,6 +24,8 @@ sl. no. | **data type**         |
         Tabular column.1. Interface  
 
 ![interface1](https://user-images.githubusercontent.com/110443214/188564362-e80552d8-68ba-474a-a552-678f2a647c26.JPG)
+   
+                                            Figure.1.Interface types
 
 The interface construct is used to connect the design and testbench.
 
@@ -33,7 +35,7 @@ Below diagram shows connecting design and testbench without interface.
 
 ![int Diagram](https://user-images.githubusercontent.com/110443214/187849761-4804babe-bebe-4c8f-8c41-b08bf7dd3e0d.jpg)
 
-                        Figure.1.top module without interface
+                        Figure.2.top module without interface
  
  
 
@@ -44,7 +46,7 @@ Below diagram shows connecting design and testbench with the interface.
 
 ![interface Diagram](https://user-images.githubusercontent.com/110443214/187851196-6acc7850-4fb0-4960-9515-3a329d724e28.jpg)
  
-                        Figure.2.top module without interface
+                        Figure.3.top module without interface
 
 
 ---
@@ -67,7 +69,7 @@ Below figure shows the output of **and** **gate** using interface.
 
 ![interface 1png](https://user-images.githubusercontent.com/110443214/188553269-4f18c2b3-0670-4e98-b4a2-a0f86ace3ba5.png)
 
-                                         Figure.3.output for and gate with interface
+                                         Figure.4.output for and gate with interface
 
 ****Advantages of SystemVerilog interfaces****
 
@@ -107,6 +109,6 @@ Below figure shows the output of counter with parameterized interface.
 
 ![para_interf1](https://user-images.githubusercontent.com/110443214/188553684-3e4dd712-73ba-4bb8-90fd-c0e64b6b1a65.png)
 
-                                  Figure.4.Output for counter with parameterized interface
+                                  Figure.5.Output for counter with parameterized interface
 
 
