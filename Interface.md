@@ -52,6 +52,8 @@ Below diagram shows connecting design and testbench with the interface.
 `logic input_a,input_b,output_y;`       
 `endinterface`    
 
+Below figure shows the output of **and** **gate** using interface.
+
 ![interface 1png](https://user-images.githubusercontent.com/110443214/188553269-4f18c2b3-0670-4e98-b4a2-a0f86ace3ba5.png)
 
                                          Figure.3.output for and gate with interface
@@ -88,6 +90,9 @@ Parameters can be used in interfaces to make vector sizes and other declarations
 `logic [N:0] counter;`  
 `endinterface`  
 
+Here we're considering 3 bit output, where the counter counts from 0 to 7.  
+
+Below figure shows the output of counter with parameterized interface.
 
 ![para_interf1](https://user-images.githubusercontent.com/110443214/188553684-3e4dd712-73ba-4bb8-90fd-c0e64b6b1a65.png)
 
