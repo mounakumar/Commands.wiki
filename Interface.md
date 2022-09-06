@@ -125,7 +125,7 @@ Parameters can be used in interfaces to make vector sizes and other declarations
 `endinterface`  
 
 
-**TOP module for AND gate**
+**TOP module for COUNTER**
 
     //Here the interface,testbench,design module are called.
      module top();
