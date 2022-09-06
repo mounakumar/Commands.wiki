@@ -124,6 +124,23 @@ Parameters can be used in interfaces to make vector sizes and other declarations
 `logic [N:0] counter;`  
 `endinterface`  
 
+
+**TOP module for AND gate**
+
+    //Here the interface,testbench,design module are called.
+     module top();
+   
+    //parameterised interface
+     count_if inf();
+  
+    //design code of up_counter
+    up_counter u1(.clk(inf.clk), .reset(inf.reset), .counter(inf.counter));
+ 
+    //testbench for up_counter
+    upcounter_testbench u2(inf);
+ 
+    endmodule:top
+
 Here we're considering 3 bit output, where the counter counts from 0 to 7.  
 
 Below figure shows the output of counter with parameterized interface.
