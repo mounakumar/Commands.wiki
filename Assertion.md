@@ -80,7 +80,7 @@ Below are the different forms of immediate assertion syntax with and without opt
        else 
        $warning(“expression evaluates to false”);
  
-6.** With Label and Fail statement; Fail verbosity warning**
+6. **With Label and Fail statement; Fail verbosity warning**
 
        label: assert(expression)   
        else 
