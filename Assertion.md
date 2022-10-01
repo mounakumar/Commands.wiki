@@ -99,6 +99,11 @@ Below are the different forms of immediate assertion syntax with and without opt
 **Step 2:** Create sequence expressions  
 **Step 3:** Create property  
 **Step 4:** Assert property  
+
+![assert steps](https://user-images.githubusercontent.com/110443214/193404169-e3f0203a-e949-409b-ae4c-730cc2ed9331.png)
+
+                  Figure.2. Steps to create assertion
+
  
 
 
