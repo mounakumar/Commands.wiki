@@ -134,6 +134,13 @@ The functionality is represented by the combination of multiple logical events. 
   `<complex sequence expressions>`  
 `endproperty`  
 
+**Assert**
+
+The property is the one that is verified during a simulation. It has to be asserted to take effect during a simulation. SVA provides a keyword called “assert” to check the property.  
+
+**Syntax**
+
+`assertion_ name: assert_property( property_name );`
  
 
 
