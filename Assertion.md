@@ -100,7 +100,7 @@ Below are the different forms of immediate assertion syntax with and without opt
 
 **Following are the steps to create assertions:**
 
-**Step 1:** Create boolean expressions  
+**Step 1:** Create Boolean expressions  
 **Step 2:** Create sequence expressions  
 **Step 3:** Create property  
 **Step 4:** Assert property  
