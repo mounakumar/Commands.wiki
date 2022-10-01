@@ -56,35 +56,35 @@ Below are the different forms of immediate assertion syntax with and without opt
  
 2. **Only With Pass statement**  
 
-`assert(expression)`  
-`$display(“expression evaluates to true”);`  
+       assert(expression)  
+       $display(“expression evaluates to true”); 
  
 3. **With Pass and Fail statement; Fail verbosity fatal**
 
-`assert(expression) $display(“expression evaluates to true”);`  
-`else`  
-`$fatal(“expression evaluates to false”);`  
+       assert(expression) $display(“expression evaluates to true”);  
+       else 
+       $fatal(“expression evaluates to false”);  
  
 4. **Only With Fail statement; Multiple statements in Faile condition and Fail verbosity fatal**
 
-`assert(expression)`  
-      `else begin`  
-        `…….`  
-        `…….`  
-        `$fatal(“expression evaluates to false”);`  
-      `end`  
+       assert(expression)  
+       else begin  
+        …….  
+        …….  
+       $fatal(“expression evaluates to false”);  
+       end 
  
 5. **Only With Fail statement; Fail verbosity warning**  
 
-`assert(expression) `  
-`else `  
-`$warning(“expression evaluates to false”);`  
+       assert(expression)  
+       else 
+       $warning(“expression evaluates to false”);
  
 6.** With Label and Fail statement; Fail verbosity warning**
 
-`label: assert(expression) `  
-`else `  
-`$warning(“expression evaluates to false”);`  
+       label: assert(expression)   
+       else 
+       $warning(“expression evaluates to false”);  
 
 
 
