@@ -49,10 +49,10 @@ Below are the different forms of immediate assertion syntax with and without opt
 
 1. **With Pass and Fail statement; Fail verbosity info**
 
-      assert(expression)   
-      $display(“expression evaluates to true”); 
-      else   
-      $display(“expression evaluates to false”);  
+       assert(expression)   
+       $display(“expression evaluates to true”); 
+       else   
+       $display(“expression evaluates to false”);  
  
 2. **Only With Pass statement**  
 
