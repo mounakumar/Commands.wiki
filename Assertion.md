@@ -122,6 +122,17 @@ The functionality is represented by the combination of multiple logical events. 
 `<test expression>`  
 `endsequence`  
 
+**Property**
+
+* A number of sequences can be combined logically or sequentially to create more complex sequences.  
+* Systemverilog asserion provides a keyword to represent these complex sequential behaviors called “property”.  
+
+**Syntax**
+
+`property name_of_property;`  
+  `<test expression> or`  
+  `<complex sequence expressions>`  
+`endproperty`  
 
  
 
