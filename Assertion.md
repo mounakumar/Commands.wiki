@@ -45,7 +45,46 @@ The immediate assertion statement is a test of an expression performed when the 
 
 * If an assertion fails and no else clause is specified, the tool shall, by default call $error.
 
+Below are the different forms of immediate assertion syntax with and without optional items  
 
+1. **With Pass and Fail statement; Fail verbosity info**
+
+`assert(expression) `  
+`$display(“expression evaluates to true”); `  
+`else `  
+`$display(“expression evaluates to false”);`  
+ 
+2. **Only With Pass statement**  
+
+`assert(expression)`  
+`$display(“expression evaluates to true”);`  
+ 
+3. **With Pass and Fail statement; Fail verbosity fatal**
+
+`assert(expression) $display(“expression evaluates to true”);`  
+`else`  
+`$fatal(“expression evaluates to false”);`  
+ 
+4. **Only With Fail statement; Multiple statements in Faile condition and Fail verbosity fatal**
+
+`assert(expression)`  
+      `else begin`  
+        `…….`  
+        `…….`  
+        `$fatal(“expression evaluates to false”);`  
+      `end`  
+ 
+5. **Only With Fail statement; Fail verbosity warning**  
+
+`assert(expression) `  
+`else `  
+`$warning(“expression evaluates to false”);`  
+ 
+6.** With Label and Fail statement; Fail verbosity warning**
+
+`label: assert(expression) `  
+`else `  
+`$warning(“expression evaluates to false”);`  
 
 
 
