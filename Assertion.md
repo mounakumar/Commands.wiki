@@ -105,6 +105,23 @@ Below are the different forms of immediate assertion syntax with and without opt
                   Figure.2. Steps to create assertion  
 
 
+**Boolean expressions**
+
+The functionality is represented by the combination of multiple logical events. These events could be simple Boolean expressions.  
+
+**Sequence**  
+
+* In any design model, the functionality is represented by the combination of multiple logical events.  
+* These events could be simple Boolean expression that get evaluated on the same clock edge or could be events that evaluate over a period of time involving multiple clock cycles.  
+* Systemverilog asserion provides a key word to represent these events called "sequence".  
+* The basic syntax of a sequence is given below,
+
+**Syntax**
+
+`sequence name_of_sequence;`  
+`<test expression>`  
+`endsequence`  
+
 
  
 
