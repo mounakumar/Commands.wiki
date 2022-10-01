@@ -18,6 +18,8 @@ Assertions are primarily used to validate the behavior of a design. An assertion
 * Immediate Assertions
 * Concurrent Assertions
 
+---
+
 ## Immediate Assertion
 
 The immediate assertion statement is a test of an expression performed when the statement is executed in the procedural code. If the expression evaluates to X, Z or 0, then it is interpreted as being false and the assertion is said to fail. Otherwise, the expression is interpreted as being true and the assertion is said to pass.  
@@ -33,6 +35,7 @@ The immediate assertion statement is a test of an expression performed when the 
 * The statement associated with else is called a fail statement and is executed if the expression evaluates to false.  
 * Both pass and fail statements are optional.    
 * Since the assertion is a statement that something must be true, the failure of an assertion shall have a severity associated with it. By default, the severity of an assertion failure is an error.  
+
 * Other severity levels can be specified by including one of the following severity system tasks in the fail statement:  
  
 1. **$fatal** - It generates a run-time fatal assertion error, which terminates the simulation with an error code.  
@@ -85,6 +88,8 @@ Below are the different forms of immediate assertion syntax with and without opt
        label: assert(expression)   
        else 
        $warning(“expression evaluates to false”);  
+
+---
 
 ## Concurrent Assertion  
 
