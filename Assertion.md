@@ -24,8 +24,8 @@ The immediate assertion statement is a test of an expression performed when the 
 
 **Syntax:**``label: assert(expression) action_block; ``   
  
-* The `action block` is executed immediately after the evaluation of the assert expression.  
-* The `action_block` specifies what actions are taken upon success or failure of the assertion.   
+* The action block is executed immediately after the evaluation of the assert expression.  
+* The action_block specifies what actions are taken upon success or failure of the assertion.   
 
 `action_block`  
 
