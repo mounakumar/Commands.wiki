@@ -37,7 +37,7 @@ The immediate assertion statement is a test of an expression performed when the 
  
 1. **$fatal** - It generates a run-time fatal assertion error, which terminates the simulation with an error code.  
 
-2.**$error** - It is a simple SystemVerilog construct that emits an error severity message.  
+2. **$error** - It is a simple SystemVerilog construct that emits an error severity message.  
 
 3. **$warning** - It is a run-time warning, which can be suppressed in a tool-specific manner.  
 
