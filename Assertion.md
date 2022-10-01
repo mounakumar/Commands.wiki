@@ -31,7 +31,19 @@ The immediate assertion statement is a test of an expression performed when the 
 
 * The pass statement is executed if the expression evaluates to true.  
 * The statement associated with else is called a fail statement and is executed if the expression evaluates to false.  
-* Both pass and fail statements are optional.  
+* Both pass and fail statements are optional.    
+* Since the assertion is a statement that something must be true, the failure of an assertion shall have a severity associated with it. By default, the severity of an assertion failure is an error.  
+* Other severity levels can be specified by including one of the following severity system tasks in the fail statement:  
+ 
+1. **$fatal** - It generates a run-time fatal assertion error, which terminates the simulation with an error code.  
+
+2.**$error** - It is a simple SystemVerilog construct that emits an error severity message.  
+
+3. **$warning** - It is a run-time warning, which can be suppressed in a tool-specific manner.  
+
+4. **$info** - It indicates that the assertion failure carries no specific severity.  
+
+* If an assertion fails and no else clause is specified, the tool shall, by default call $error.
 
 
 
