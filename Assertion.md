@@ -86,5 +86,21 @@ Below are the different forms of immediate assertion syntax with and without opt
        else 
        $warning(“expression evaluates to false”);  
 
+## Concurrent Assertion  
+
+* An assertion that checks the sequence of events spread over multiple clock cycles is called a concurrent assertion.  
+* They execute in parallel with other always blocks concurrently, hence it is known as a concurrent assertion.    
+* Unlike immediate assertion, the concurrent assertion is evaluated only at clock tick. Thus, it is a clock-based evaluation model and an expression used in the concurrent assertion is always tied to a clock definition.   
+* The Keyword differentiates the immediate assertion from the concurrent assertion is “property.”  
+
+**Following are the steps to create assertions:**
+
+Step 1: Create boolean expressions
+Step 2: Create sequence expressions
+Step 3: Create property
+Step 4: Assert property
+ 
+
+
 
 
