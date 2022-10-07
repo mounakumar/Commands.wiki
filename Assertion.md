@@ -145,7 +145,7 @@ The property is the one that is verified during a simulation. It has to be asser
 
 **Syntax**
 
-`assertion_ name: assert_property( property_name );`
+`assertion_ name: assert property( property_name );`
  
 
 
